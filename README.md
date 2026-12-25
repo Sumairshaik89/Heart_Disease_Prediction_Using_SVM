@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ❤️ Heart Disease Prediction Using Support Vector Machine (SVM)
 
 [![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://www.python.org/)
@@ -304,3 +305,6 @@ Tests validate:
 | `POST` | `/api/predict/batch` | Batch patient inference |
 | `GET` | `/api/predictions/history` | Stored prediction audit log |
 | `DELETE`| `/api/predictions/history` | Clear audit log |
+=======
+# Heart_Disease_Prediction_Using_SVM
+>>>>>>> 9667dc09802957bf40ea8f8ab63c4f35cfcdd984
